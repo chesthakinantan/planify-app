@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planify - To Do List</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a2d9d6a66f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Tombol Profil -->
+  <button id="profileBtn" class="profile-btn">👤</button>
+
+  <!-- Modal Profil -->
+  <div id="profileModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div class="profile-pic">
+        <img src="img/profile.jpg" alt="Profile Picture" />
+      </div>
+      <h2>Chestha Kinantan Lunneta</h2>
+      <p class="role">Student</p>
+      <p class="bio">A passionate TKJ student who loves technology, creativity, and continuous learning. ✨</p>
+      <div class="socials">
+        <a href="mailto:chesthakinantan@gmail.com"><i class="fas fa-envelope"></i> chesthakinantan@gmail.com</a>
+        <a href="https://www.instagram.com/cheynln" target="_blank"><i class="fab fa-instagram"></i> @cheynln</a>
+        <a href="https://www.tiktok.com/@cheesthaa" target="_blank"><i class="fab fa-tiktok"></i> @cheesthaa</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigasi Kembali -->
+  <a href="index.html" class="back-btn">← Back</a>
+
+  <!-- Konten To Do -->
+  <main class="todo-main">
+    <div class="todo-app">
+      <h2>My Planify To-Do List</h2>
+      <p class="desc">
+        Manage your daily activities with Planify! Add, edit, mark as done, or delete tasks easily.  
+        Stay on track and achieve your goals 🎀
+      </p>
+
+      <!-- Tutorial -->
+      <div class="tutorial">
+        <p>📌 Tutorial Icons:</p>
+        <ul>
+          <li>✅ = mark as done</li>
+          <li>✏️ = edit task</li>
+          <li>🗑️ = delete task</li>
+        </ul>
+      </div>
+
+      <!-- Input -->
+      <div class="input-wrap">
+        <input type="text" id="taskInput" placeholder="Write a new task..." />
+        <button id="addBtn">➕</button>
+      </div>
+
+      <!-- Filter & Clear -->
+      <div class="controls">
+        <div class="filters">
+          <button class="filter" data-filter="all">All</button>
+          <button class="filter" data-filter="pending">Pending</button>
+          <button class="filter" data-filter="done">Done</button>
+        </div>
+        <button id="clearAllBtn">Clear All</button>
+      </div>
+
+      <!-- Task List -->
+      <ul id="taskList" class="task-list"></ul>
+    </div>
+  </main>
+
+  <footer>© 2025 Planify. Made with 💖</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
